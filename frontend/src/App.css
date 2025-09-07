@@ -1,0 +1,23 @@
+body {
+  background-color: #1e2126;
+}
+
+a,
+h1,
+button,
+.icon,
+label {
+  color: white;
+}
+
+.main {
+  overflow: hidden;
+  min-height: 100vh;
+  position: relative;
+}
+
+.routes {
+  padding-top: 4rem;
+  z-index: 50;
+  position: relative;
+}

@@ -1,0 +1,115 @@
+.homepage a, h2, p, button {
+    color: white;
+}
+
+.homepage {
+    min-height: 93vh;
+    background: url('/1.jpg');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+    position: relative;
+}
+
+.homepage-content {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    max-width: 500px;
+}
+
+.homepage-content h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.homepage-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.homepage-content button {
+  background-color: #dc2626; /* red-600 */
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.homepage-content button:hover {
+  background-color: #550404; /* red-700 */
+}
+
+section h2 {
+    font-size: 60px;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 50% each */
+  width: 100%;
+}
+
+.image-section {
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: center;     /* Center vertically */
+  padding: 2rem;
+}
+
+.centered-image {
+  max-width: 80%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain; /* Maintains aspect ratio */
+}
+
+.text-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+}
+
+.text-section h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.text-section p {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .homepage {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+  
+  .homepage-content {
+    max-width: 100%;
+    text-align: center;
+  }
+  
+  .homepage-content h2 {
+    font-size: 2rem;
+  }
+  
+  .homepage-content p {
+    font-size: 1rem;
+  }
+}
